@@ -25,3 +25,10 @@ BCC (BPF Compiler Collection) was installed in the Ubuntu WSL2 environment.
 5. Conclusion
 
 BCC installation and preliminary process monitoring were verified successfully. This testing prepares the environment for further KernelGuard development.
+6. Additional BCC Verification
+
+- Verified execsnoop-bpfcc executable path.
+- Successfully launched BCC process monitoring.
+- Observed process execution events.
+- PID and PPID columns displayed.
+- Monitoring tool verification: PASS
