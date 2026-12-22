@@ -17,3 +17,20 @@ Member 3 - Testing and Validation
 ## Current Status
 Waiting for the latest integrated source code
 from team members.
+
+## Additional Member 3 Testing
+
+### BPF Loading Test
+- Created and executed bpf_loading_test.py.
+- BPF program loaded successfully.
+
+### Independent PID Selection Test
+- Created and executed pid_filter_test.py.
+- Target PID identified.
+- Selected and non-selected PIDs distinguished.
+- Independent PID selection test passed.
+
+### Pending Integration Validation
+- Kernel-level PID filtering with the integrated controller.
+- Selected and non-selected process monitoring.
+- Integrated execve event verification.
